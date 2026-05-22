@@ -1,0 +1,94 @@
+header {
+    background-color: lightblue;
+    border-radius: 0px 0px 10px 10px;
+    text-align: center;
+    margin-top: -10px ;
+}
+
+.card {
+    border-radius: 5px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+img {
+    width: 200px;
+    height: 300px;
+}
+
+table {
+    border: 1px solid black;
+    width: 100vh;
+    text-align: center;
+    border-collapse: collapse;
+}
+table, th ,td {
+    border: 1px solid black;
+}
+thead {
+    background-color: aqua;
+}
+
+.required {
+  color: #cc0000;
+}
+
+.form {
+    margin-bottom: 25px;
+    padding: 25px;
+}
+.form1 {
+    text-align: center;
+}
+.form1 input {
+    padding: 4px 6px;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+
+button {
+  margin-top: 20px;
+  gap: 10px;
+  background-color: rgb(188, 114, 218);
+}
+
+/* second form  */
+.radio-group,
+.checkbox-group {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+ 
+.inline-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 5px;
+}
+
+/* add image */
+
+.img2 {
+    border-radius: 50%;
+    width: 200px;
+    height: 250px;
+    object-fit: cover;
+}
+.img3 {
+    /* border-radius: 50% / 45%; */
+    /* clip-path: ellipse(45% 45% at 45% 45%); */
+    border-radius: 50%;
+    width: 400px;
+    height: 200px;
+    object-fit: cover;
+
+}
